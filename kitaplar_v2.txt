@@ -1,0 +1,30 @@
+101|Nutuk|Mustafa Kemal Ataturk|600
+102|1984|George Orwell|352
+103|Sefiller|Victor Hugo|500
+104|Suc ve Ceza|Dostoyevski|687
+105|Kucuk Prens|Antoine de Saint-Exupery|112
+106|Kurk Mantolu Madonna|Sabahattin Ali|160
+107|Kuyucakli Yusuf|Sabahattin Ali|220
+108|Calikusu|Resat Nuri Guntekin|384
+109|Ince Memed|Yasar Kemal|436
+110|Tutunamayanlar|Oguz Atay|724
+111|Hayvan Ciftligi|George Orwell|152
+112|Satranc|Stefan Zweig|96
+113|Donusum|Franz Kafka|80
+114|Simyaci|Paulo Coelho|184
+115|Savas ve Baris|Lev Tolstoy|1225
+116|Anna Karenina|Lev Tolstoy|864
+117|Fareler ve Insanlar|John Steinbeck|128
+118|Beyaz Dis|Jack London|256
+119|Martin Eden|Jack London|520
+120|Robinson Crusoe|Daniel Defoe|320
+121|Monte Kristo Kontu|Alexandre Dumas|1552
+122|Uc Silahsorler|Alexandre Dumas|640
+123|Don Kisot|Miguel de Cervantes|1024
+124|Seker Portakali|Jose Mauro de Vasconcelos|184
+125|Yabanci|Albert Camus|112
+126|Yaban|Yakup Kadri Karaosmanoglu|216
+127|Ask-i Memnu|Halit Ziya Usakligil|400
+128|Eylul|Mehmet Rauf|288
+129|Sinekli Bakkal|Halide Edip Adivar|448
+130|Saatleri Ayarlama Enstitusu|Ahmet Hamdi Tanpinar|400
